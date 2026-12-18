@@ -26,3 +26,7 @@ Clinics, auto businesses, e-commerce stores, restaurants, real estate and local 
 - GitHub: [@shujaa-x](https://github.com/shujaa-x)
 
 Send a message with your business name and what you want to grow — website, Google ranking, social media or ads.
+
+---
+
+**Want this for your business? [DM me on Instagram](https://www.instagram.com/digital_white.co/) or [open a service inquiry](https://github.com/shujaa-x/crm-for-small-business/issues/new?template=service-inquiry.md).**
