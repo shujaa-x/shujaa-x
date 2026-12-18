@@ -14,7 +14,8 @@ I help businesses grow with websites, SEO, social media and paid ads that bring 
 
 ## Featured Work
 
-- [CRM for Small Business](https://github.com/shujaa-x/crm-for-small-business) — WATI-style WhatsApp CRM demo with Team Inbox, Contacts, Broadcast, Templates, Automation and Analytics
+- [CRM for Small Business — Live Demo](https://shujaa-x.github.io/crm-for-small-business/) — WATI-style WhatsApp CRM demo with Team Inbox, Contacts, Broadcast, Templates, Automation and Analytics
+- [Sample Landing Pages](https://shujaa-x.github.io/sample-landing-pages/) — clinic, rent a car, auto parts and limo landing page samples
 
 ## Who I Work With
 
