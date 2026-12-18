@@ -1,16 +1,28 @@
-## Hi there 👋
+# Shujaat Sabir
 
-<!--
-**shujaa-x/shujaa-x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, Digital White — Building Brands**
 
-Here are some ideas to get you started:
+I help businesses grow with websites, SEO, social media and paid ads that bring real leads, not just likes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- **Web Development** — fast, modern business websites built to convert visitors into customers
+- **SEO** — Google rankings, local SEO and Google Business Profile growth
+- **Social Media Marketing** — content, reels and campaigns for Instagram, Facebook, TikTok and YouTube
+- **Meta Ads** — Facebook and Instagram ad campaigns focused on leads and sales
+- **WhatsApp CRM & Automation** — lead management, team inbox, broadcast and follow-up systems for small businesses
+
+## Featured Work
+
+- [CRM for Small Business](https://github.com/shujaa-x/crm-for-small-business) — WATI-style WhatsApp CRM demo with Team Inbox, Contacts, Broadcast, Templates, Automation and Analytics
+
+## Who I Work With
+
+Clinics, auto businesses, e-commerce stores, restaurants, real estate and local service businesses that want more calls, messages and orders.
+
+## Let's Work Together
+
+- Instagram: [@digital_white.co](https://www.instagram.com/digital_white.co/)
+- GitHub: [@shujaa-x](https://github.com/shujaa-x)
+
+Send a message with your business name and what you want to grow — website, Google ranking, social media or ads.
